@@ -90,10 +90,10 @@
 ### 🤖 AI usage
 
 <p align="center">
-  <img src="assets/ai-usage.svg" width="840" alt="AI token dashboard: Codex 2.89B tokens in 121 sessions since Nov 1, Claude 100M+ tokens in one build session, QQ bot 2.30M input tokens with 90% cache hit, zero-token automation">
+  <img src="assets/ai-usage.svg" width="840" alt="AI token dashboard: Codex 2.89B tokens in 121 sessions since Nov 1, Claude (Code + desktop) 1.57B tokens, QQ bot 2.30M input tokens with 90% cache hit, zero-token automation">
 </p>
 
-<p align="center"><sub>Real numbers: Codex from its local thread database · the bot from AstrBot's own stats table (both re-counted 2026-11-29) · Claude from the session's usage meter during the Cloud Server build (a lower bound).</sub></p>
+<p align="center"><sub>Real numbers: Codex from its local thread database · the bot from AstrBot's own stats table (both re-counted 2026-11-29) · Claude total covers Claude Code + the Claude desktop app; the Claude Code part (378M, 11/28–11/29, deduped) is verified in my local logs.</sub></p>
 
 ### 💪 Strengths
 

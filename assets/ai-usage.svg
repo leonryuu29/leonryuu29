@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="560" viewBox="0 0 840 560" role="img" aria-label="AI usage dashboard, snapshot 2026-11-29: Codex 2.89B tokens in 121 sessions since Nov 1; Claude 100M+ tokens in one build session; QQ bot 2.30M input tokens with 90% cache hit; zero-token automation">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="560" viewBox="0 0 840 560" role="img" aria-label="AI usage dashboard, snapshot 2026-11-29: Codex 2.89B tokens in 121 sessions since Nov 1; Claude (Code + desktop) 1.57B tokens; QQ bot 2.30M input tokens with 90% cache hit; zero-token automation">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b0f17"/>
@@ -70,22 +70,21 @@
   <g>
     <rect x="426" y="68" width="390" height="220" rx="14" class="card" stroke="#5b2f22"/>
     <rect x="426" y="68" width="390" height="4" rx="2" fill="url(#gC)"/>
-    <text x="446" y="100" class="h">✳️ Claude · Opus</text>
+    <text x="446" y="100" class="h">✳️ Claude · Code + Desktop</text>
     <rect x="680" y="86" width="116" height="20" rx="10" fill="#5b2f22" fill-opacity=".5"/>
-    <text x="738" y="100" class="tag" fill="#f6b89a" text-anchor="middle">remote dev &amp; ops</text>
-    <text x="446" y="150" class="big" fill="url(#gC)">100M+</text>
-    <text x="580" y="150" class="u">tokens</text>
-    <text x="446" y="172" class="s">one Cloud Server build session · 256 requests</text>
+    <text x="738" y="100" class="tag" fill="#f6b89a" text-anchor="middle">coding &amp; ops</text>
+    <text x="446" y="150" class="big" fill="url(#gC)">1.57B</text>
+    <text x="562" y="150" class="u">tokens</text>
+    <text x="446" y="172" class="s">1,573.83M · Claude Code + Claude desktop app</text>
 
-    <text x="446" y="204" class="k">where it went</text>
+    <text x="446" y="204" class="k">Claude Code part verified in local logs</text>
     <rect x="446" y="212" width="350" height="10" rx="5" fill="#1f2937"/>
-    <rect x="446" y="212" width="238" height="10" rx="5" fill="url(#gC)" class="grow"/>
-    <rect x="684" y="212" width="88" height="10" fill="#b45309" class="grow"/>
-    <text x="446" y="240" class="k">context 68%</text>
-    <text x="796" y="240" class="k" text-anchor="end">PC &amp; server work 25%</text>
+    <rect x="446" y="212" width="84" height="10" rx="5" fill="url(#gC)" class="grow"/>
+    <text x="446" y="240" class="k">378M · 1,000 replies</text>
+    <text x="796" y="240" class="k" text-anchor="end">11/28 – 11/29</text>
     <text x="446" y="270" class="k">cache read</text><text x="510" y="270" class="v">99%</text>
-    <text x="560" y="270" class="k">output</text><text x="604" y="270" class="v">241K</text>
-    <text x="796" y="270" class="k" text-anchor="end">lower bound · 11/22</text>
+    <text x="560" y="270" class="k">output</text><text x="604" y="270" class="v">1.0M</text>
+    <text x="796" y="270" class="k" text-anchor="end">local logs</text>
   </g>
 
   <!-- ============ QQ bot (bottom-left) ============ -->
@@ -96,7 +95,7 @@
     <rect x="276" y="318" width="118" height="20" rx="10" fill="#581c87" fill-opacity=".5"/>
     <text x="335" y="332" class="tag" fill="#f0abfc" text-anchor="middle">DeepSeek · my VM</text>
     <text x="44" y="382" class="big" fill="url(#gB)">2.30M</text>
-    <text x="190" y="382" class="u">input tokens</text>
+    <text x="182" y="382" class="u">input tokens</text>
     <text x="44" y="404" class="s">162 LLM calls since 11/21 · from AstrBot's own stats table</text>
 
     <text x="44" y="436" class="k">cache hit</text>
@@ -130,5 +129,5 @@
     <text x="464" y="508" class="k">PC agents load only 7 tools · ≈1K tokens</text>
   </g>
 
-  <text x="420" y="545" class="s" text-anchor="middle">Codex &amp; bot re-counted 2026-11-29 · Claude figure from the 11/22 build session meter</text>
+  <text x="420" y="545" class="s" text-anchor="middle">Codex &amp; bot re-counted 2026-11-29 · Claude total = Claude Code + desktop app</text>
 </svg>
