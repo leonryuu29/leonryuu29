@@ -9,7 +9,7 @@
       <p>Hi, I'm Leonryuu. I like turning ideas into small projects that actually run, and untangling complex problems into clear explanations.</p>
       <p>
         <img src="https://img.shields.io/badge/based_in-Bielefeld_🇩🇪-1f6feb?style=flat-square" alt="Based in Bielefeld">
-        <img src="https://img.shields.io/badge/public_projects-6-8957e5?style=flat-square" alt="6 public projects">
+        <img src="https://img.shields.io/badge/public_projects-7-8957e5?style=flat-square" alt="7 public projects">
         <img src="https://img.shields.io/badge/automated_checks-170%2B-2ea043?style=flat-square" alt="170+ automated checks">
       </p>
     </td>
@@ -32,6 +32,7 @@
 
 | When | What |
 |:--|:--|
+| **Nov&nbsp;29** | 🌏 Built a **[Simplified Chinese UI localization toolkit for CeVIO AI](https://github.com/leonryuu29/cevio-ai-zh-cn)**: 1,716 translated UI strings, a strict QA validator, resource-assembly build + sandboxed load test (6/6 assemblies), and install/uninstall scripts with SHA-256-checked backups |
 | **Nov&nbsp;26** | 📦 Delivered **Datenpaket v1.0** for the IPM team: JSON Schema data contract, example + error packages and a one-command checker `pruefe_json.py`, so teammates can validate their JSON without reading the schema |
 | **Nov&nbsp;26** | 💬 Self-hosted **[WhatsApp MCP](https://github.com/lharries/whatsapp-mcp)** on Windows (Go bridge with CGO + Python server) so Claude can read my project group chats; found and fixed a bridge bug where out-of-order history batches overwrote a chat's last-active time, and repaired the affected records |
 | **Nov&nbsp;22** | ☁️ Built **Cloud Server** from zero: Linux, systemd, cron, SSH, my own MCP server, a self-healing watchdog and an acceptance suite (**26 pass · 0 fail**) |
@@ -146,6 +147,7 @@
 
   <ul>
     <li>📦 IPM: switching the data pipeline from synthetic to real company data (handover on 04.12.)</li>
+    <li>🎀 Building a Yuzuki Yukari (結月ゆかり) desktop pet</li>
     <li>☁️ Keeping my cloud assistant light and self-healing; next up: a weekly pandas report on my music taste and a Docker + Jupyter data workspace on the server</li>
     <li>🎧 <a href="https://live-deutsch-studio.vercel.app/">Live Deutsch Studio</a>: my private live German → Chinese translation studio for phone and PC</li>
     <li>📚 Turning completed coursework into clear demos while getting better at AI, data science, full-stack engineering, German and embedded systems, and keeping everything a little fun</li>
