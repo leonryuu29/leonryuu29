@@ -1,0 +1,10 @@
+{
+  "collected_at": "2026-12-03 12:53",
+  "codex": {"sessions": 122, "tokens": 2901180744, "since": "2026-11-01", "model": "DeepSeek Flash",
+            "baseline": {"date": "11/22", "tokens": 2330000000, "sessions": 92}, "cache_hit_pct": 98, "cache_hit_date": "11/22"},
+  "claude_code": {"replies": 1069, "tokens": 393572036, "cache_read": 388062512, "output": 1055701, "cache_hit_pct": 98.9, "first": "2026-11-28", "last": "2026-12-03"},
+  "claude_desktop_manual": {"tokens": 1195530000, "as_of": "2026-11-29",
+            "note": "Moyo's figure: Claude Code + desktop = 1,573.83M on 11/29, minus the 378.30M Claude Code had in local logs then. Update by hand when Moyo gives a new total."},
+  "antigravity": {"calls": 1662, "conversations": 68, "tokens": 232646011, "cache_read": 204806255, "output": 2239448, "cache_hit_pct": 88.9, "first": "2026-11-27", "last": "2026-12-03", "top_model": "Gemini 4 Neon"},
+  "bot": {"calls": 170, "input": 2413287, "cached": 2160896, "output": 22939, "avg_s": 1.8, "cache_hit_pct": 89.5, "since": "2026-11-21"}
+}
