@@ -10,7 +10,7 @@
       <p>
         <img src="https://img.shields.io/badge/based_in-Bielefeld_🇩🇪-1f6feb?style=flat-square" alt="Based in Bielefeld">
         <img src="https://img.shields.io/badge/public_projects-7-8957e5?style=flat-square" alt="7 public projects">
-        <img src="https://img.shields.io/badge/automated_checks-170%2B-2ea043?style=flat-square" alt="170+ automated checks">
+        <img src="https://img.shields.io/badge/automated_checks-240%2B-2ea043?style=flat-square" alt="240+ automated checks">
       </p>
     </td>
     <td width="21%" align="center" valign="middle">
@@ -32,6 +32,7 @@
 
 | When | What |
 |:--|:--|
+| **Dec&nbsp;1** | 📦 Delivered the **Kartonagen data package** for the IPM team three days early: 18 packaging variants (15 with real catalogue dimensions, 3 synthetic edge cases), 75 customers and 2,600 orders built straight from the team's Excel template, a source/assumption PDF, and the checker ported to JavaScript with parity tests against the Python version (**112 tests** green) |
 | **Nov&nbsp;29** | 🌏 Built a **[Simplified Chinese UI localization toolkit for CeVIO AI](https://github.com/leonryuu29/cevio-ai-zh-cn)**: 1,716 translated UI strings, a strict QA validator, resource-assembly build + sandboxed load test (6/6 assemblies), and install/uninstall scripts with SHA-256-checked backups |
 | **Nov&nbsp;26** | 📦 Delivered **Datenpaket v1.0** for the IPM team: JSON Schema data contract, example + error packages and a one-command checker `pruefe_json.py`, so teammates can validate their JSON without reading the schema |
 | **Nov&nbsp;26** | 💬 Self-hosted **[WhatsApp MCP](https://github.com/lharries/whatsapp-mcp)** on Windows (Go bridge with CGO + Python server) so Claude can read my project group chats; found and fixed a bridge bug where out-of-order history batches overwrote a chat's last-active time, and repaired the affected records |
@@ -52,9 +53,9 @@
     </td>
     <td width="50%" valign="top">
       <h4>📦 <a href="https://github.com/leonryuu29/ipm-datenerhebung">ipm-datenerhebung</a></h4>
-      Data side of an LLM-assisted variant-management prototype (team project): JSON Schema data contract, synthetic ERP data, Excel → CSV/JSON converter and the new <b>Datenpaket v1.0</b> handover. <b>39 tests</b>, including Playwright tests against the team's prototype.
+      Data side of an LLM-assisted variant-management prototype (team project): JSON Schema data contract, synthetic ERP data, Excel → CSV/JSON converter, the <b>Datenpaket v1.0</b> handover and a Kartonagen data package (18 variants, 2,600 orders) with Python + JavaScript checkers. <b>112 tests</b>, including Playwright tests against the team's prototype.
       <br><br>
-      <code>Python</code> <code>JSON Schema</code> <code>pytest</code> <code>Playwright</code>
+      <code>Python</code> <code>JavaScript</code> <code>JSON Schema</code> <code>pytest</code> <code>Playwright</code>
     </td>
   </tr>
   <tr>
