@@ -1,10 +1,50 @@
 {
-  "collected_at": "2026-12-04 21:37",
-  "codex": {"sessions": 122, "tokens": 2901180744, "since": "2026-11-01", "model": "DeepSeek Flash",
-            "baseline": {"date": "11/22", "tokens": 2330000000, "sessions": 92}, "cache_hit_pct": 98, "cache_hit_date": "11/22"},
-  "claude_code": {"replies": 1817, "tokens": 565939100, "cache_read": 557017368, "output": 1570889, "cache_hit_pct": 98.7, "first": "2026-11-28", "last": "2026-12-04"},
-  "claude_desktop_manual": {"tokens": 1195530000, "as_of": "2026-11-29",
-            "note": "Moyo's figure: Claude Code + desktop = 1,573.83M on 11/29, minus the 378.30M Claude Code had in local logs then. Update by hand when Moyo gives a new total."},
-  "antigravity": {"calls": 1777, "conversations": 73, "tokens": 245308656, "cache_read": 215263308, "output": 2386695, "cache_hit_pct": 88.6, "first": "2026-11-27", "last": "2026-12-04", "top_model": "Gemini 4 Neon"},
-  "bot": {"calls": 183, "input": 2603329, "cached": 2329856, "output": 24504, "avg_s": 1.8, "cache_hit_pct": 89.5, "since": "2026-11-21"}
+  "collected_at": "2026-12-05 22:24",
+  "codex": {
+    "sessions": 125,
+    "tokens": 2905799044,
+    "since": "2026-11-01",
+    "model": "DeepSeek Flash",
+    "baseline": {
+      "date": "11/22",
+      "tokens": 2330000000,
+      "sessions": 92
+    },
+    "cache_hit_pct": 98,
+    "cache_hit_date": "11/22"
+  },
+  "claude_code": {
+    "replies": 3060,
+    "tokens": 795680645,
+    "cache_read": 781250693,
+    "output": 2498900,
+    "cache_hit_pct": 98.5,
+    "first": "2026-11-28",
+    "last": "2026-12-05"
+  },
+  "claude_desktop_manual": {
+    "tokens": 1195530000,
+    "as_of": "2026-11-29",
+    "note": "Moyo's figure: Claude Code + desktop = 1,573.83M on 11/29, minus the 378.30M Claude Code had in local logs then. Update by hand when Moyo gives a new total."
+  },
+  "antigravity": {
+    "calls": 2288,
+    "conversations": 120,
+    "tokens": 284753270,
+    "cache_read": 250401678,
+    "output": 2927656,
+    "cache_hit_pct": 88.8,
+    "first": "2026-11-27",
+    "last": "2026-12-05",
+    "top_model": "Gemini 4 Neon"
+  },
+  "bot": {
+    "calls": 183,
+    "input": 2603329,
+    "cached": 2329856,
+    "output": 24504,
+    "avg_s": 1.8,
+    "cache_hit_pct": 89.5,
+    "since": "2026-11-21"
+  }
 }

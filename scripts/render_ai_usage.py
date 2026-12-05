@@ -48,7 +48,7 @@ def card(x, y, grad, stroke, icon_title, tag, tag_fill, tag_text, big, unit, sub
         f'<rect x="{x+CW-20-tw}" y="{y+18}" width="{tw:.0f}" height="20" rx="10" fill="{tag_fill}" fill-opacity=".5"/>',
         f'<text x="{x+CW-20-tw/2:.0f}" y="{y+32}" class="tag" fill="{tag_text}" text-anchor="middle">{esc(tag)}</text>',
         f'<text x="{bx}" y="{y+82}" class="big" fill="url(#{grad})">{esc(big)}</text>',
-        f'<text x="{bx + bigw(big) + 12}" y="{y+82}" class="u">{esc(unit)}</text>',
+        f'<text x="{bx + bigw(big) + 20}" y="{y+82}" class="u">{esc(unit)}</text>',
         f'<text x="{bx}" y="{y+104}" class="s">{esc(sub)}</text>',
     ]
     if bar_label is not None:
