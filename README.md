@@ -7,7 +7,9 @@
       <h1>𝑳𝒆𝒐𝒏𝒓𝒚𝒖𝒖 ♫</h1>
       <p><i>Software engineering student in Germany.<br>I build, break, fix, and write it down.</i></p>
       <p>Hi, I'm Leonryuu. I like turning ideas into small projects that actually run, and untangling complex problems into clear explanations.</p>
+      <p>🌙 <b><a href="https://moyo.moe">moyo.moe</a></b> · my starry-watercolor picture-book site: works, logs and links</p>
       <p>
+        <a href="https://moyo.moe"><img src="https://img.shields.io/badge/website-moyo.moe-ff7eb6?style=flat-square&logo=astro&logoColor=white" alt="Website: moyo.moe"></a>
         <img src="https://img.shields.io/badge/based_in-Bielefeld_🇩🇪-1f6feb?style=flat-square" alt="Based in Bielefeld">
         <img src="https://img.shields.io/badge/public_projects-7-8957e5?style=flat-square" alt="7 public projects">
         <img src="https://img.shields.io/badge/automated_checks-240%2B-2ea043?style=flat-square" alt="240+ automated checks">
@@ -22,6 +24,7 @@
 ### 👋 About me
 
 - 🎓 Studying software engineering in Germany (HSBI)
+- 🌙 Building my own site, [moyo.moe](https://moyo.moe): a hand-drawn, day/night watercolor picture book
 - 🧩 Into AI agents, data, full-stack products, computer vision and embedded systems
 - ☁️ Running my own cloud server with a self-healing, low-token AI assistant that lives in QQ
 - 🔌 Wiring AI into the tools I actually use: MCP servers for QQ, my server and WhatsApp
@@ -32,6 +35,7 @@
 
 | When | What |
 |:--|:--|
+| **Dec&nbsp;5** | 🌙 Launched **[moyo.moe](https://moyo.moe)**, my personal site: Astro on Cloudflare Pages with day/night watercolor transitions, Chinese + English pages, RSS/sitemap and Open Graph cards, an owner-only stats dashboard behind Cloudflare Access, Playwright smoke tests and scheduled health checks |
 | **Dec&nbsp;1** | 📦 Delivered the **Kartonagen data package** for the IPM team three days early: 18 packaging variants (15 with real catalogue dimensions, 3 synthetic edge cases), 75 customers and 2,600 orders built straight from the team's Excel template, a source/assumption PDF, and the checker ported to JavaScript with parity tests against the Python version (**112 tests** green) |
 | **Nov&nbsp;29** | 🌏 Built a **[Simplified Chinese UI localization toolkit for CeVIO AI](https://github.com/leonryuu29/cevio-ai-zh-cn)**: 1,716 translated UI strings, a strict QA validator, resource-assembly build + sandboxed load test (6/6 assemblies), and install/uninstall scripts with SHA-256-checked backups |
 | **Nov&nbsp;26** | 📦 Delivered **Datenpaket v1.0** for the IPM team: JSON Schema data contract, example + error packages and a one-command checker `pruefe_json.py`, so teammates can validate their JSON without reading the schema |
@@ -39,7 +43,6 @@
 | **Nov&nbsp;22** | ☁️ Built **Cloud Server** from zero: Linux, systemd, cron, SSH, my own MCP server, a self-healing watchdog and an acceptance suite (**26 pass · 0 fail**) |
 | **Nov&nbsp;22** | 💸 Cut the bot's per-call context from ~20K tokens to a bounded window and moved every frequent check into **zero-token** code |
 | **Nov&nbsp;18** | 🗄️ Finished **Big Data Praktikum 2** (Cassandra + MovieLens) with **54/54 tests** and a mutation test |
-| **Nov&nbsp;17** | 🎬 Shipped **AniTrack**, plus turned two older projects into public demos with CI, reports and verification |
 
 ### 🛠️ A few things I've made
 
@@ -100,14 +103,6 @@
 
 | | |
 |:--|:--|
-| **Code** | Python · TypeScript · C# · Java · JavaScript · Go · C · SQL |
-| **Web** | Next.js · NestJS · Spring Boot · Vue 3 · REST APIs · OpenAPI · MongoDB · MySQL |
-| **Data** | Redis · Cassandra · CQL · data modelling · JSON Schema data contracts · Excel → JSON pipelines |
-| **AI & Vision** | OpenCV · YOLO · SORT tracking · LLM prototypes · prompt + data interfaces |
-| **AI Agents** | MCP servers (FastMCP) · self-hosted MCP (WhatsApp) · AstrBot · Claude Code · Codex · Antigravity · tool design · low-token automation |
-| **Testing** | pytest · Playwright · Vitest · mutation tests · acceptance scripts · GitHub Actions CI |
-| **Cloud & Ops** | Ubuntu server · systemd · cron · SSH tunnels · IMAP · Docker · self-healing watchdog |
-| **Embedded** | STM32F103 · STM32CubeMX · HAL · GPIO · I2C · interrupts |
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
