@@ -7,7 +7,7 @@
       <h1>𝑳𝒆𝒐𝒏𝒓𝒚𝒖𝒖 ♫</h1>
       <p><i>Software engineering student in Germany.<br>I build, break, fix, and write it down.</i></p>
       <p>Hi, I'm Leonryuu. I like turning ideas into small projects that actually run, and untangling complex problems into clear explanations.</p>
-      <p>🌙 <b><a href="https://moyo.moe">moyo.moe</a></b> · my starry-watercolor picture-book site: works, logs and links</p>
+      <p>🌙 <b><a href="https://moyo.moe">moyo.moe</a></b> · my day/night watercolor picture-book site: works, logs, a skills star map, and a hidden jazz-bar night</p>
       <p>
         <a href="https://moyo.moe"><img src="https://img.shields.io/badge/website-moyo.moe-ff7eb6?style=flat-square&logo=astro&logoColor=white" alt="Website: moyo.moe"></a>
         <img src="https://img.shields.io/badge/based_in-Bielefeld_🇩🇪-1f6feb?style=flat-square" alt="Based in Bielefeld">
@@ -24,7 +24,7 @@
 ### 👋 About me
 
 - 🎓 Studying software engineering in Germany (HSBI)
-- 🌙 Building my own site, [moyo.moe](https://moyo.moe): a hand-drawn, day/night watercolor picture book
+- 🌙 Building my own site, [moyo.moe](https://moyo.moe): a hand-drawn, day/night watercolor picture book in Chinese + English, with a small local studio so I can edit the text myself
 - 🧩 Into AI agents, data, full-stack products, computer vision and embedded systems
 - ☁️ Running my own cloud server with a self-healing, low-token AI assistant that lives in QQ
 - 🔌 Wiring AI into the tools I actually use: MCP servers for QQ, my server and WhatsApp
@@ -35,6 +35,7 @@
 
 | When | What |
 |:--|:--|
+| **Dec&nbsp;6** | 🍸 Added an **on the rocks** night mood to [moyo.moe](https://moyo.moe) (original art and sound only): red/blue bar lights, a glass whose ice melts in real time, a four-tap 150 BPM entry that starts an original walking-bass loop and unlocks a little bar piano; extras are lazy-loaded to stay inside a 6 KB JS budget, checked on a preview branch before going live. Also built a local content studio (`studio.cmd`) that validates edits and re-subsets the fonts |
 | **Dec&nbsp;5** | 🌙 Launched **[moyo.moe](https://moyo.moe)**, my personal site: Astro on Cloudflare Pages with day/night watercolor transitions, Chinese + English pages, RSS/sitemap and Open Graph cards, an owner-only stats dashboard behind Cloudflare Access, Playwright smoke tests and scheduled health checks |
 | **Dec&nbsp;1** | 📦 Delivered the **Kartonagen data package** for the IPM team three days early: 18 packaging variants (15 with real catalogue dimensions, 3 synthetic edge cases), 75 customers and 2,600 orders built straight from the team's Excel template, a source/assumption PDF, and the checker ported to JavaScript with parity tests against the Python version (**112 tests** green) |
 | **Nov&nbsp;29** | 🌏 Built a **[Simplified Chinese UI localization toolkit for CeVIO AI](https://github.com/leonryuu29/cevio-ai-zh-cn)**: 1,716 translated UI strings, a strict QA validator, resource-assembly build + sandboxed load test (6/6 assemblies), and install/uninstall scripts with SHA-256-checked backups |
@@ -42,7 +43,6 @@
 | **Nov&nbsp;26** | 💬 Self-hosted **[WhatsApp MCP](https://github.com/lharries/whatsapp-mcp)** on Windows (Go bridge with CGO + Python server) so Claude can read my project group chats; found and fixed a bridge bug where out-of-order history batches overwrote a chat's last-active time, and repaired the affected records |
 | **Nov&nbsp;22** | ☁️ Built **Cloud Server** from zero: Linux, systemd, cron, SSH, my own MCP server, a self-healing watchdog and an acceptance suite (**26 pass · 0 fail**) |
 | **Nov&nbsp;22** | 💸 Cut the bot's per-call context from ~20K tokens to a bounded window and moved every frequent check into **zero-token** code |
-| **Nov&nbsp;18** | 🗄️ Finished **Big Data Praktikum 2** (Cassandra + MovieLens) with **54/54 tests** and a mutation test |
 
 ### 🛠️ A few things I've made
 

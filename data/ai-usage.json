@@ -1,8 +1,8 @@
 {
-  "collected_at": "2026-12-05 22:24",
+  "collected_at": "2026-12-06 21:46",
   "codex": {
-    "sessions": 125,
-    "tokens": 2905799044,
+    "sessions": 126,
+    "tokens": 2906183397,
     "since": "2026-11-01",
     "model": "DeepSeek Flash",
     "baseline": {
@@ -14,13 +14,13 @@
     "cache_hit_date": "11/22"
   },
   "claude_code": {
-    "replies": 3060,
-    "tokens": 795680645,
-    "cache_read": 781250693,
-    "output": 2498900,
-    "cache_hit_pct": 98.5,
+    "replies": 3378,
+    "tokens": 857452821,
+    "cache_read": 840988343,
+    "output": 2784340,
+    "cache_hit_pct": 98.4,
     "first": "2026-11-28",
-    "last": "2026-12-05"
+    "last": "2026-12-06"
   },
   "claude_desktop_manual": {
     "tokens": 1195530000,
@@ -28,23 +28,23 @@
     "note": "Moyo's figure: Claude Code + desktop = 1,573.83M on 11/29, minus the 378.30M Claude Code had in local logs then. Update by hand when Moyo gives a new total."
   },
   "antigravity": {
-    "calls": 2288,
-    "conversations": 120,
-    "tokens": 284753270,
-    "cache_read": 250401678,
-    "output": 2927656,
-    "cache_hit_pct": 88.8,
+    "calls": 2351,
+    "conversations": 124,
+    "tokens": 294319796,
+    "cache_read": 258879514,
+    "output": 3073825,
+    "cache_hit_pct": 88.9,
     "first": "2026-11-27",
-    "last": "2026-12-05",
+    "last": "2026-12-06",
     "top_model": "Gemini 4 Neon"
   },
   "bot": {
-    "calls": 183,
-    "input": 2603329,
-    "cached": 2329856,
-    "output": 24504,
+    "calls": 186,
+    "input": 2643482,
+    "cached": 2356480,
+    "output": 24770,
     "avg_s": 1.8,
-    "cache_hit_pct": 89.5,
+    "cache_hit_pct": 89.1,
     "since": "2026-11-21"
   }
 }
