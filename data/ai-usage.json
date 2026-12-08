@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-07 21:37",
+  "collected_at": "2026-12-08 22:47",
   "codex": {
     "sessions": 126,
     "tokens": 2906183397,
@@ -14,13 +14,13 @@
     "cache_hit_date": "11/22"
   },
   "claude_code": {
-    "replies": 3845,
-    "tokens": 956682047,
-    "cache_read": 937466494,
-    "output": 3181827,
-    "cache_hit_pct": 98.3,
+    "replies": 4503,
+    "tokens": 1091371746,
+    "cache_read": 1068574513,
+    "output": 3689150,
+    "cache_hit_pct": 98.2,
     "first": "2026-11-28",
-    "last": "2026-12-07"
+    "last": "2026-12-08"
   },
   "claude_desktop_manual": {
     "tokens": 1195530000,
@@ -28,23 +28,23 @@
     "note": "Moyo's figure: Claude Code + desktop = 1,573.83M on 11/29, minus the 378.30M Claude Code had in local logs then. Update by hand when Moyo gives a new total."
   },
   "antigravity": {
-    "calls": 2562,
-    "conversations": 128,
-    "tokens": 327194606,
-    "cache_read": 286379972,
-    "output": 3398715,
-    "cache_hit_pct": 88.4,
+    "calls": 2638,
+    "conversations": 131,
+    "tokens": 337595324,
+    "cache_read": 295550988,
+    "output": 3460547,
+    "cache_hit_pct": 88.5,
     "first": "2026-11-27",
-    "last": "2026-12-07",
+    "last": "2026-12-08",
     "top_model": "Gemini 4 Neon"
   },
   "bot": {
-    "calls": 195,
-    "input": 2767499,
-    "cached": 2471168,
-    "output": 26105,
+    "calls": 198,
+    "input": 2806702,
+    "cached": 2503680,
+    "output": 26560,
     "avg_s": 1.8,
-    "cache_hit_pct": 89.3,
+    "cache_hit_pct": 89.2,
     "since": "2026-11-21"
   }
 }
