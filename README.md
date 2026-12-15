@@ -35,6 +35,7 @@
 
 | When | What |
 |:--|:--|
+| **Dec&nbsp;15** | 🔁 Gave **[Cloud Server](https://github.com/leonryuu29/cloud-server)** a release pipeline: GitHub Actions CI with **41 offline tests** on every PR, a one-command `install.sh` (test → backup → replace → cron → restart, rollback on failure), and self-updates from `main` that skip broken builds. The bot grew to **26 MCP tools**, adding an anime airing tracker with a wake-only-on-new-episodes doorbell and a weekly NetEase Music listening report |
 | **Dec&nbsp;6** | 🍸 Added an **on the rocks** night mood to [moyo.moe](https://moyo.moe) (original art and sound only): red/blue bar lights, a glass whose ice melts in real time, a four-tap 150 BPM entry that starts an original walking-bass loop and unlocks a little bar piano; extras are lazy-loaded to stay inside a 6 KB JS budget, checked on a preview branch before going live. Also built a local content studio (`studio.cmd`) that validates edits and re-subsets the fonts |
 | **Dec&nbsp;5** | 🌙 Launched **[moyo.moe](https://moyo.moe)**, my personal site: Astro on Cloudflare Pages with day/night watercolor transitions, Chinese + English pages, RSS/sitemap and Open Graph cards, an owner-only stats dashboard behind Cloudflare Access, Playwright smoke tests and scheduled health checks |
 | **Dec&nbsp;1** | 📦 Delivered the **Kartonagen data package** for the IPM team three days early: 18 packaging variants (15 with real catalogue dimensions, 3 synthetic edge cases), 75 customers and 2,600 orders built straight from the team's Excel template, a source/assumption PDF, and the checker ported to JavaScript with parity tests against the Python version (**112 tests** green) |
@@ -42,7 +43,6 @@
 | **Nov&nbsp;26** | 📦 Delivered **Datenpaket v1.0** for the IPM team: JSON Schema data contract, example + error packages and a one-command checker `pruefe_json.py`, so teammates can validate their JSON without reading the schema |
 | **Nov&nbsp;26** | 💬 Self-hosted **[WhatsApp MCP](https://github.com/lharries/whatsapp-mcp)** on Windows (Go bridge with CGO + Python server) so Claude can read my project group chats; found and fixed a bridge bug where out-of-order history batches overwrote a chat's last-active time, and repaired the affected records |
 | **Nov&nbsp;22** | ☁️ Built **Cloud Server** from zero: Linux, systemd, cron, SSH, my own MCP server, a self-healing watchdog and an acceptance suite (**26 pass · 0 fail**) |
-| **Nov&nbsp;22** | 💸 Cut the bot's per-call context from ~20K tokens to a bounded window and moved every frequent check into **zero-token** code |
 
 ### 🛠️ A few things I've made
 
@@ -50,7 +50,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4>☁️ <a href="https://github.com/leonryuu29/cloud-server">Cloud Server</a></h4>
-      A 2-vCPU cloud VM turned into a self-healing AI assistant: AstrBot + DeepSeek + a hand-written <b>MCP server (21 tools)</b>, a zero-token watchdog that re-sends missed pushes, an important-mail doorbell, MCP-over-SSH collaboration with Claude / Codex and a 26-check acceptance script. 10 chapters of docs.
+      A 2-vCPU cloud VM turned into a self-healing AI assistant: AstrBot + DeepSeek + a hand-written <b>MCP server (26 tools)</b>, a zero-token watchdog that re-sends missed pushes, an important-mail doorbell, MCP-over-SSH collaboration with Claude / Codex, a 26-check acceptance script and <b>41 offline tests</b> gating every PR in GitHub Actions; the server pulls <code>main</code> itself and rolls back if tests or MCP fail. 10 chapters of docs.
       <br><br>
       <code>Python</code> <code>FastMCP</code> <code>AstrBot</code> <code>systemd</code> <code>cron</code>
     </td>
