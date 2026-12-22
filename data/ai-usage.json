@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-22 21:37",
+  "collected_at": "2026-12-22 22:30",
   "codex": {
     "sessions": 142,
     "tokens": 2947531837,
@@ -14,10 +14,10 @@
     "cache_hit_date": "11/22"
   },
   "claude_code": {
-    "replies": 6586,
-    "tokens": 1513345129,
-    "cache_read": 1469678684,
-    "output": 5684019,
+    "replies": 6602,
+    "tokens": 1515866598,
+    "cache_read": 1471999276,
+    "output": 5696986,
     "cache_hit_pct": 97.5,
     "first": "2026-11-28",
     "last": "2026-12-22"
