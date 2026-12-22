@@ -11,7 +11,7 @@
       <p>
         <a href="https://moyo.moe"><img src="https://img.shields.io/badge/website-moyo.moe-ff7eb6?style=flat-square&logo=astro&logoColor=white" alt="Website: moyo.moe"></a>
         <img src="https://img.shields.io/badge/based_in-Bielefeld_🇩🇪-1f6feb?style=flat-square" alt="Based in Bielefeld">
-        <img src="https://img.shields.io/badge/public_projects-7-8957e5?style=flat-square" alt="7 public projects">
+        <img src="https://img.shields.io/badge/public_projects-8-8957e5?style=flat-square" alt="8 public projects">
         <img src="https://img.shields.io/badge/automated_checks-240%2B-2ea043?style=flat-square" alt="240+ automated checks">
       </p>
     </td>
@@ -35,6 +35,7 @@
 
 | When | What |
 |:--|:--|
+| **Dec&nbsp;22** | 📻 Gave **[moyo.moe](https://moyo.moe)** a **Night Radio**: a mini-player and bilingual `/music/` page with 6 tracks (Opus, loudness-matched to −16 LUFS) that keeps playing across pages once started, a synthesized sound-effect pack loaded only when sound is on, a living sky with dusk / night / deep-night phases and a header dial, and a daily star-slip card draw with rarities and a collection book; eager JS held to a 6.5 KB budget, each feature shipped as its own pull request |
 | **Dec&nbsp;15** | 🔁 Gave **[Cloud Server](https://github.com/leonryuu29/cloud-server)** a release pipeline: GitHub Actions CI with **41 offline tests** on every PR, a one-command `install.sh` (test → backup → replace → cron → restart, rollback on failure), and self-updates from `main` that skip broken builds. The bot grew to **26 MCP tools**, adding an anime airing tracker with a wake-only-on-new-episodes doorbell and a weekly NetEase Music listening report |
 | **Dec&nbsp;6** | 🍸 Added an **on the rocks** night mood to [moyo.moe](https://moyo.moe) (original art and sound only): red/blue bar lights, a glass whose ice melts in real time, a four-tap 150 BPM entry that starts an original walking-bass loop and unlocks a little bar piano; extras are lazy-loaded to stay inside a 6 KB JS budget, checked on a preview branch before going live. Also built a local content studio (`studio.cmd`) that validates edits and re-subsets the fonts |
 | **Dec&nbsp;5** | 🌙 Launched **[moyo.moe](https://moyo.moe)**, my personal site: Astro on Cloudflare Pages with day/night watercolor transitions, Chinese + English pages, RSS/sitemap and Open Graph cards, an owner-only stats dashboard behind Cloudflare Access, Playwright smoke tests and scheduled health checks |
@@ -42,7 +43,6 @@
 | **Nov&nbsp;29** | 🌏 Built a **[Simplified Chinese UI localization toolkit for CeVIO AI](https://github.com/leonryuu29/cevio-ai-zh-cn)**: 1,716 translated UI strings, a strict QA validator, resource-assembly build + sandboxed load test (6/6 assemblies), and install/uninstall scripts with SHA-256-checked backups |
 | **Nov&nbsp;26** | 📦 Delivered **Datenpaket v1.0** for the IPM team: JSON Schema data contract, example + error packages and a one-command checker `pruefe_json.py`, so teammates can validate their JSON without reading the schema |
 | **Nov&nbsp;26** | 💬 Self-hosted **[WhatsApp MCP](https://github.com/lharries/whatsapp-mcp)** on Windows (Go bridge with CGO + Python server) so Claude can read my project group chats; found and fixed a bridge bug where out-of-order history batches overwrote a chat's last-active time, and repaired the affected records |
-| **Nov&nbsp;22** | ☁️ Built **Cloud Server** from zero: Linux, systemd, cron, SSH, my own MCP server, a self-healing watchdog and an acceptance suite (**26 pass · 0 fail**) |
 
 ### 🛠️ A few things I've made
 
@@ -143,7 +143,6 @@
   <br>
 
   <ul>
-    <li>📦 IPM: switching the data pipeline from synthetic to real company data (handover on 04.12.)</li>
     <li>🎀 Building a Yuzuki Yukari (結月ゆかり) desktop pet</li>
     <li>☁️ Keeping my cloud assistant light and self-healing; next up: a weekly pandas report on my music taste and a Docker + Jupyter data workspace on the server</li>
     <li>🎧 <a href="https://live-deutsch-studio.vercel.app/">Live Deutsch Studio</a>: my private live German → Chinese translation studio for phone and PC</li>
