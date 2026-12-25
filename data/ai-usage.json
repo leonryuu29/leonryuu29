@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-25 00:59",
+  "collected_at": "2026-12-25 21:37",
   "codex": {
     "sessions": 142,
     "tokens": 2947531837,
@@ -14,13 +14,13 @@
     "cache_hit_date": "11/22"
   },
   "claude_code": {
-    "replies": 7877,
-    "tokens": 1827321054,
-    "cache_read": 1768171800,
-    "output": 7809734,
-    "cache_hit_pct": 97.2,
+    "replies": 8559,
+    "tokens": 2016549651,
+    "cache_read": 1948101522,
+    "output": 9149810,
+    "cache_hit_pct": 97,
     "first": "2026-11-28",
-    "last": "2026-12-24"
+    "last": "2026-12-25"
   },
   "claude_desktop_manual": {
     "tokens": 1195530000,
