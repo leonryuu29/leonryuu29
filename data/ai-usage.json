@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-22 22:30",
+  "collected_at": "2026-12-25 00:59",
   "codex": {
     "sessions": 142,
     "tokens": 2947531837,
@@ -14,13 +14,13 @@
     "cache_hit_date": "11/22"
   },
   "claude_code": {
-    "replies": 6602,
-    "tokens": 1515866598,
-    "cache_read": 1471999276,
-    "output": 5696986,
-    "cache_hit_pct": 97.5,
+    "replies": 7877,
+    "tokens": 1827321054,
+    "cache_read": 1768171800,
+    "output": 7809734,
+    "cache_hit_pct": 97.2,
     "first": "2026-11-28",
-    "last": "2026-12-22"
+    "last": "2026-12-24"
   },
   "claude_desktop_manual": {
     "tokens": 1195530000,
@@ -39,12 +39,12 @@
     "top_model": "Gemini 4 Neon"
   },
   "bot": {
-    "calls": 270,
-    "input": 4109685,
-    "cached": 3643648,
-    "output": 44095,
+    "calls": 273,
+    "input": 4150966,
+    "cached": 3671680,
+    "output": 44669,
     "avg_s": 2.1,
-    "cache_hit_pct": 88.7,
+    "cache_hit_pct": 88.5,
     "since": "2026-11-21"
   }
 }
