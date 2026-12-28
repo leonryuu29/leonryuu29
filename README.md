@@ -133,7 +133,7 @@
 | | Language | Level |
 |:--|:--|:--|
 | 🇨🇳 | **中文** | Native |
-| 🇩🇪 | **Deutsch** | C1 (telc) · studying and exams in German |
+| 🇩🇪 | **Deutsch** | C1 · studying and exams, and living in German |
 | 🇬🇧 | **English** | Study & code |
 | 🇯🇵 | **日本語** | ちょっとだけ |
 
