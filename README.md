@@ -1,9 +1,9 @@
 <table width="100%">
   <tr>
-    <td width="24%" align="center" valign="middle">
-      <img src="assets/milk-animated.webp" width="145" alt="Milk from maimai">
+    <td width="30%" align="center" valign="middle">
+      <img src="assets/milk-animated.webp" width="225" alt="Milk from maimai">
     </td>
-    <td width="52%" align="center" valign="middle">
+    <td width="40%" align="center" valign="middle">
       <h1>𝑳𝒆𝒐𝒏𝒓𝒚𝒖𝒖 ♫</h1>
       <p><i>Software engineering student in Germany.<br>I build, break, fix, and write it down.</i></p>
       <p>🌙 <b><a href="https://moyo.moe">moyo.moe</a></b> · watercolor picture-book site &amp; night radio</p>
@@ -13,8 +13,8 @@
         <img src="https://img.shields.io/badge/checks-240%2B-2ea043?style=flat-square" alt="240+ automated checks">
       </p>
     </td>
-    <td width="24%" align="center" valign="middle">
-      <img src="assets/salt-animated.webp" width="132" alt="Salt from maimai">
+    <td width="30%" align="center" valign="middle">
+      <img src="assets/salt-animated.webp" width="205" alt="Salt from maimai">
     </td>
   </tr>
 </table>
