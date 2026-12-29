@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="248" viewBox="0 0 840 248" role="img" aria-label="Activity overview (Past 12 months): 336 commits, 62 pull requests, 42 issues, 0 code reviews across 460 contributions.">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+      .title { font-size: 15px; font-weight: 600; fill: #1f2328; }
+      .pill-txt { font-size: 11px; font-weight: 500; fill: #59636e; }
+      .body { font-size: 13px; fill: #1f2328; }
+      .repo { font-size: 13px; font-weight: 600; fill: #0969da; }
+      .muted { font-size: 12.5px; fill: #59636e; }
+      .stat-num { font-size: 19px; font-weight: 700; fill: #1f2328; }
+      .stat-lbl { font-size: 11.5px; fill: #59636e; }
+      .ax-num { font-size: 13.5px; font-weight: 700; fill: #1f2328; }
+      .ax-lbl { font-size: 12px; fill: #59636e; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="247" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+
+  <!-- Left column -->
+  <text x="28" y="42" class="title">Activity overview</text>
+  <rect x="197" y="26" width="213" height="22" rx="11" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="303.5" y="41" class="pill-txt" text-anchor="middle">Past 12 months · 460 contributions</text>
+
+  <!-- Repo book icon (Octicon repo) -->
+  <g transform="translate(28, 76)" fill="#59636e">
+    <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>
+  </g>
+  <text x="52" y="88" class="body">Contributed to</text>
+  <text x="52" y="109" class="repo">moyo.moe, ipm-datenerhebung,</text>
+  <text x="52" y="129" class="repo">cloud-server, Big-Data-Praktikum</text>
+  <text x="52" y="149" class="muted">and 11 other public repositories</text>
+
+  <line x1="28" y1="168" x2="410" y2="168" stroke="#e8ecef" stroke-width="1"/>
+  <g>
+    <text x="28" y="196" class="stat-num">336</text>
+    <text x="28" y="213" class="stat-lbl">Commits</text>
+    <text x="124" y="196" class="stat-num">62</text>
+    <text x="124" y="213" class="stat-lbl">Pull requests</text>
+    <text x="220" y="196" class="stat-num">42</text>
+    <text x="220" y="213" class="stat-lbl">Issues</text>
+    <text x="316" y="196" class="stat-num">0</text>
+    <text x="316" y="213" class="stat-lbl">Reviews</text>
+  </g>
+
+  <!-- Vertical divider -->
+  <line x1="436" y1="28" x2="436" y2="220" stroke="#e8ecef" stroke-width="1"/>
+
+  <!-- Right column: 4-axis cross radar -->
+  <g>
+    <line x1="634" y1="60" x2="634" y2="192" stroke="#1a7f37" stroke-width="2" stroke-linecap="round"/>
+    <line x1="568" y1="126" x2="700" y2="126" stroke="#1a7f37" stroke-width="2" stroke-linecap="round"/>
+
+    <g class="radar">
+      <polygon points="634.0,126.0 651.1,126.0 634.0,147.7 572.0,126.0" fill="#2da44e" fill-opacity="0.42" stroke="#1a7f37" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="634.0" cy="126.0" r="4.0" fill="#ffffff" stroke="#1a7f37" stroke-width="2.1"/>
+    <circle cx="651.1" cy="126.0" r="4.0" fill="#ffffff" stroke="#1a7f37" stroke-width="2.1"/>
+    <circle cx="634.0" cy="147.7" r="4.0" fill="#ffffff" stroke="#1a7f37" stroke-width="2.1"/>
+    <circle cx="572.0" cy="126.0" r="4.0" fill="#ffffff" stroke="#1a7f37" stroke-width="2.1"/>
+    </g>
+
+    <!-- Top: Code reviews -->
+    <text x="634" y="31" class="ax-num" text-anchor="middle">0</text>
+    <text x="634" y="47" class="ax-lbl" text-anchor="middle">Code reviews</text>
+
+    <!-- Right: Issues -->
+    <text x="714" y="124" class="ax-num" text-anchor="start">42</text>
+    <text x="714" y="141" class="ax-lbl" text-anchor="start">Issues</text>
+
+    <!-- Bottom: Pull requests -->
+    <text x="634" y="213" class="ax-num" text-anchor="middle">62</text>
+    <text x="634" y="229" class="ax-lbl" text-anchor="middle">Pull requests</text>
+
+    <!-- Left: Commits -->
+    <text x="554" y="124" class="ax-num" text-anchor="end">336</text>
+    <text x="554" y="141" class="ax-lbl" text-anchor="end">Commits</text>
+  </g>
+</svg>
