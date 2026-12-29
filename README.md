@@ -1,7 +1,7 @@
 <table width="100%">
   <tr>
     <td width="21%" align="center" valign="middle">
-      <img src="https://static.wikia.nocookie.net/maimai/images/d/da/Character_Milk_Maimai_DX_PRiSM_PLUS.png/revision/latest?cb=20250528010042" width="135" alt="Milk from maimai">
+      <img src="assets/milk-animated.webp" width="135" alt="Milk from maimai">
     </td>
     <td width="58%" align="center" valign="middle">
       <h1>𝑳𝒆𝒐𝒏𝒓𝒚𝒖𝒖 ♫</h1>
@@ -16,7 +16,7 @@
       </p>
     </td>
     <td width="21%" align="center" valign="middle">
-      <img src="https://static.wikia.nocookie.net/maimai/images/2/29/Character_Salt_Maimai_DX_PRiSM_PLUS.png/revision/latest?cb=20250528010041" width="120" alt="Salt from maimai">
+      <img src="assets/salt-animated.webp" width="120" alt="Salt from maimai">
     </td>
   </tr>
 </table>
